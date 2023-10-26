@@ -1,1 +1,197 @@
-Welcome to the chat-cifo-java-2023 wiki!
+
+---
+
+# D R A F T   -   D R A F T   -   D R A F T   -   D R A F T
+
+---
+
+Welcome to the **Chat project** wiki!
+
+# Project Summary
+
+The purpose of this project is the creation of a chat system. The system is distributed in three main components:
+
+- A SPA (Single-page application) based on **React** that runs the chat environment and is consumed by users through a web browser.
+- An administration website, which uses **Thymeleaf** for its rendering and whose purpose is the maintenance and management of the rooms and users of the chat system through **CRUD** operations.
+- A **Spring Boot** application that serves both, the **React** application clients by synchronizing chats and other necessary functionalities, and the administration website in **Thymeleaf** for operations functionality **CRUD** and its data persistence.
+
+The communications of the chat functionality between the **React** client application and the **Spring Boot** server application are performed using **WebSockets**. While other data provision, such as the rooms predefined by the system, are delivered through a **REST API**. The administration website in **Thymeleaf** is implemented within the **Spring Boot** application that renders the pages based on **HTTP request/response** cycles.
+
+
+# Domain model
+
+[!][TODO: insert the Domain model diagram]
+
+# Sequence diagrams 
+[!][TODO: interesting for cases of creating nickname and/or room/channel. And for the connection/subscription to a room/channel]
+
+# Navigation diagram
+[!][TODO: Thymeleaf Admin website navigation]
+
+# Class diagram
+[!][TODO: class diagram]
+
+# Functionalities
+[!] [TODO]
+
+
+# Domains
+[!][NOTE: This "Domains" will be left as general technical info, or must be customized on project case]
+
+[!][TODO: Sockets are routed to @Controller class]
+
+[!][NOTE: Domains vs Architecture Domain vs Project structure]
+
+## RestController
+
+In a Spring Boot application, the RestController acts as the presentation layer responsible for handling incoming HTTP requests. It receives requests from clients, processes them, and returns responses as RESTful web services. This component typically maps HTTP methods (GET, POST, PUT, DELETE) to specific methods and serves as a bridge between the client and the application's core logic.
+
+## Controller
+The Controller in Spring Boot serves as the intermediary between the user interface (e.g., a web page) and the application's backend.
+
+It processes user input, triggers corresponding actions, and orchestrates the flow of data. Controllers often contain business logic and route requests to the appropriate services for further processing.
+
+## Service
+The Service layer encapsulates the application's core business logic and domain-specific operations. 
+
+It serves as the intermediary between controllers and repositories, handling the application's high-level functionality. Services are responsible for implementing and managing the business rules and application-specific operations, ensuring separation of concerns within the application.
+
+## Repository
+The Repository layer in Spring Boot is responsible for data access and database interactions. It abstracts the underlying data source (e.g., a database) and provides methods for CRUD operations.
+
+It typically uses technologies like JPA, Hibernate, or Spring Data to simplify data access and management, promoting database abstraction and data integrity.
+
+## Model
+The Model represents the data structure of the application, defining the object's attributes and relationships. It often corresponds to database entities and is used for data storage and retrieval.
+
+In Spring Boot, Models are often annotated with JPA or Hibernate annotations to facilitate database mapping and object-relational mapping (ORM).
+
+
+## Utilities
+Utilities are helper classes or methods that provide reusable functionalities to various parts of the application. In Spring Boot, utilities can encompass a wide range of tasks, such as data validation, date/time formatting, encryption, or custom data transformations. They help streamline code, improve code reusability, and enhance the overall maintainability of the application.
+
+
+# Model
+
+## Room 
+[!][NOTE: Room vs Channel??]
+```
+    private int id; 
+    private String guid; 
+    private String title; // title vs name??    
+    private String description;
+    /TODO ... 
+    private User owner; 
+    // when users owns room, there are a system user for predefined rooms... alternative: isDesfault isPredefined ...
+    owner != moderator 
+      
+```
+
+## User
+
+```
+   private int id; 
+   private String guid; 
+   private String name;
+   private String surname;
+   private String nickname;
+   private String email;
+   //TODO ...
+```
+
+## Message
+```
+   private int id; 
+   private String guid; 
+   private User user;
+   private Room room;
+   private String body; //body vs text??
+   //TODO ...
+```
+
+# DB diagram
+[!][NOTE: DB diagram or ER diagram]
+
+[!][TODO: ...]
+
+
+# Sockets
+[!][TODO ...]
+
+# REST API 
+[!][TODO ...]
+
+# Website Endpoints 
+[!][NOTE: Website Endpoit vs Website routes, best in Spring boot Wolrd????]
+
+[!][TODO ...]
+
+
+
+# Product Backlog
+| id | Item | Priority | Effort | Sprint | Status |
+|---:|------|----------|--------|:------:|--------|
+| 1 | Basic Spring Boot Application : WebSockets chat, REST API rooms, Admin Website Room CRUD | | | 1 |  |
+| 2 | Basic Chat React Application: WebSockets chat, temporal users, one room at time per user, Preconfigured rooms selection. | | | 1 |  |
+| 3 | Basic Admin Website: CRUD for chat system preconfigurated Rooms | | | 1 |  |
+| 4 | Users can chat in multiple rooms at same time |  |  |  |  |
+| 5 | Improve style & look
+| 5 | Users can signup and own their nickname |  |  |  |  |
+| 6 | Users can create own rooms |  |  |  |  |
+| 7 | Admin can ban users |  |  |  |  |
+| 8 | Chats can be persisted in DB |  |  |  |  |
+
+
+
+# Sprint Backlog
+
+> **NOTE:**
+> 
+> *PBI: Product Backlog Item id.
+> 
+> What = PBI, How = Task, Much = Effort, Who = Who, When = done > date in sprint title
+
+
+
+## Sprint 0 - [27/03/2023]
+ 
+| PBI | Task | Effort | Who | status | Comments |
+|-----|------|--------|-----|--------|----------|
+| N/A | Analisys, Architecture, deploy options | | Team | Done |  |
+| N/A | Research AWS. Lambda, Gateway, DynamoDB  | | Team | Done |  |
+| N/A | Sandbox AWS   | | Team |  |  |
+| N/A | Research WebSockets server side (Spring Boot) | | Dani | Done | |
+| N/A | Sandbox WebSockets server side (Spring Boot) | | Dani | Done | |
+| N/A | Research WebSockets client side (JS / React) | | Nico | Done | |
+| N/A | Sandbox WebSockets client side (JS / React) | | Nico | Done | |
+| N/A | Research Thymeleaf | | Jordi | Done | |
+| N/A | Sandbox Thymeleaf | | Jordi | Done | |
+| N/A | Research Spring Boot JPA | | Dani | Done | |
+| N/A | Research H2 Database | | Dani | Done | |
+| N/A | Sandbox Spring Boot persistence JPA, H2 DB | | Dani |  | |
+| N/A | Project Wiki initial version| | Dani | Done | |
+| N/A | Wiki complete TODO sections, provide TODO diagrams  | | Team |  | (*) Breakdown distributing assignments |
+| PBI | Task | Effort | Who | status | Comments |
+
+## Sprint 1 - [03/11/2023]
+
+| PBI | Task | Effort | Who | status | Comments |
+|-----|------|--------|-----|--------|----------|
+
+
+
+## Sprint 2 - [8/10/2023 ??  10/11/2023 ??]
+
+| PBI | Task | Effort | Who | status | Comments |
+|-----|------|--------|-----|--------|----------|
+
+
+
+# Roles
+
+|||
+|---|---|
+| SPA React Application | **Nico Ogno** |
+| Admin Website Thymeleaf | **Jordi C. Ruiz** |
+| Spring Boot Application | **Daniel Vázquez** |
+
