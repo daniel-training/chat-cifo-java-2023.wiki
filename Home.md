@@ -36,11 +36,9 @@ The communications of the chat functionality between the **React** client applic
 
 
 # Domains
-[!][NOTE: This "Domains" will be left as general technical info, or must be customized on project case]
+[!][TODO: Sockets are routed to @Controller class, but detail pub/sub pattern and the messageBroker]
 
-[!][TODO: Sockets are routed to @Controller class]
-
-[!][NOTE: Domains vs Architecture Domain vs Project structure]
+[!][NOTE: Domains vs Architecture Layer vs Project structure]
 
 ## RestController
 
@@ -115,16 +113,74 @@ Utilities are helper classes or methods that provide reusable functionalities to
 [!][TODO: ...]
 
 
-# Sockets
-[!][TODO ...]
+# Endpoints
 
-# REST API 
-[!][TODO ...]
+## WebSockets
 
-# Website Endpoints 
+
+
+- Register/Connect to the Chat WebSocket service (handshake)
+
+    (*) use the `ws` protocol to request the WebSocket connection
+
+```
+/chat-websockets-service
+
+```
+Example:
+```
+ws://localhost:8080/chat-websockets-service
+```
+
+Endpoints to consume the Chat services:
+
+
+- Publish/Subscribe (broadcast to multiple consumers)
+
+```
+/topic/{room}
+```
+
+- Point to Point (unique consumer)
+
+```
+/queue/{room}
+```
+
+- Send message
+
+```
+/app/chat/{room}
+```
+
+
+[!][TODO: Considere use WebSockets to populate default system rooms instead of using REST API]
+
+
+## REST API 
+[!][TODO REST API for some aux operations, for example expose a list of default system rooms, but consider to implement this aux solutions using WebSockets]
+
+
+## Website Endpoints 
 [!][NOTE: Website Endpoit vs Website routes, best in Spring boot Wolrd????]
 
-[!][TODO ...]
+### Common 
+
+| Verb | URL Pattern | Action |
+|------|-------------|--------|
+| GET | / | Admin home page|
+
+### Rooms CRUD
+
+| Verb | URL Pattern | Action |
+|------|-------------|--------|
+| GET | /rooms | rooms#index |
+| GET | /rooms/new | rooms#new |
+| GET | /rooms/{id} | rooms#show |
+| POST | /rooms | rooms#create |
+| GET | /rooms/{id}/edit | rooms#edit |
+| PATCH | /rooms/{:id} | rooms#update |
+| DELETE | /rooms/{:id} | rooms#destroy |
 
 
 
@@ -140,6 +196,7 @@ Utilities are helper classes or methods that provide reusable functionalities to
 | 6 | Users can create own rooms |  |  |  |  |
 | 7 | Admin can ban users |  |  |  |  |
 | 8 | Chats can be persisted in DB |  |  |  |  |
+| 9 | Add i18n |  |  |  |  |
 
 
 
