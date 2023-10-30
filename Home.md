@@ -72,39 +72,34 @@ Utilities are helper classes or methods that provide reusable functionalities to
 # Model
 
 ## Room 
-[!][NOTE: Room vs Channel??]
+
 ```
-    private int id; 
+    private long id; 
     private String guid; 
-    private String title; // title vs name??    
-    private String description;
-    /TODO ... 
-    private User owner; 
-    // when users owns room, there are a system user for predefined rooms... alternative: isDesfault isPredefined ...
-    owner != moderator 
-      
+    private String title;
+    private String description;    
+    private User owner;       
 ```
 
 ## User
 
 ```
-   private int id; 
+   private long id; 
    private String guid; 
    private String name;
    private String surname;
    private String nickname;
-   private String email;
-   //TODO ...
+   private String email;   
 ```
 
 ## Message
+
 ```
-   private int id; 
+   private long id; 
    private String guid; 
    private User user;
    private Room room;
-   private String body; //body vs text??
-   //TODO ...
+   private String content;   
 ```
 
 # DB diagram
@@ -127,9 +122,13 @@ Utilities are helper classes or methods that provide reusable functionalities to
 /chat-websockets-service
 
 ```
-Example:
+Examples:
+
 ```
-ws://localhost:8080/chat-websockets-service
+ws://exampledomain.com/chat-websocket-service
+```
+```
+ws://localhost:8080/chat-websocket-service
 ```
 
 Endpoints to consume the Chat services:
@@ -179,8 +178,8 @@ Endpoints to consume the Chat services:
 | GET | /rooms/{id} | rooms#show |
 | POST | /rooms | rooms#create |
 | GET | /rooms/{id}/edit | rooms#edit |
-| PATCH | /rooms/{:id} | rooms#update |
-| DELETE | /rooms/{:id} | rooms#destroy |
+| PATCH | /rooms/{id} | rooms#update |
+| DELETE | /rooms/{id} | rooms#destroy |
 
 
 
@@ -196,7 +195,7 @@ Endpoints to consume the Chat services:
 | 6 | Users can create own rooms |  |  |  |  |
 | 7 | Admin can ban users |  |  |  |  |
 | 8 | Chats can be persisted in DB |  |  |  |  |
-| 9 | Add i18n |  |  |  |  |
+| 9 | Add i18n |  |  |  | (*) Pending if implicit in Basic version |
 
 
 
@@ -228,7 +227,7 @@ Endpoints to consume the Chat services:
 | N/A | Sandbox Spring Boot persistence JPA, H2 DB | | Dani |  | |
 | N/A | Project Wiki initial version| | Dani | Done | |
 | N/A | Wiki complete TODO sections, provide TODO diagrams  | | Team |  | (*) Breakdown distributing assignments |
-| PBI | Task | Effort | Who | status | Comments |
+
 
 ## Sprint 1 - [03/11/2023]
 
