@@ -78,28 +78,37 @@ Utilities are helper classes or methods that provide reusable functionalities to
     private String guid; 
     private String title;
     private String description;    
-    private User owner;       
+    private User owner;
+    // timeStamps
+    private Date createdAt; 
+    private Date updatedAt;       
 ```
 
 ## User
 
 ```
-   private long id; 
-   private String guid; 
-   private String name;
-   private String surname;
-   private String nickname;
-   private String email;   
+    private long id; 
+    private String guid; 
+    private String name;
+    private String surname;
+    private String nickname;
+    private String email;   
+    // timeStamps
+    private Date createdAt; 
+    private Date updatedAt;
+   
 ```
 
 ## Message
 
 ```
-   private long id; 
-   private String guid; 
-   private User user;
-   private Room room;
-   private String content;   
+    private long id; 
+    private String guid; 
+    private User user;
+    private Room room;
+    private String content;   
+    // timeStamp
+    private Date createdAt;     
 ```
 
 # DB diagram
@@ -119,7 +128,7 @@ Utilities are helper classes or methods that provide reusable functionalities to
     (*) use the `ws` protocol to request the WebSocket connection
 
 ```
-/chat-websockets-service
+/chat-websocket-service
 
 ```
 Examples:
@@ -184,7 +193,7 @@ Endpoints to consume the Chat services:
 
 
 # Product Backlog
-| id | Item | Priority | Effort | Sprint | Status |
+| Id | Item | Priority | Effort | Sprint | Status |
 |---:|------|----------|--------|:------:|--------|
 | 1 | Basic Spring Boot Application : WebSockets chat, REST API rooms, Admin Website Room CRUD | | | 1 |  |
 | 2 | Basic Chat React Application: WebSockets chat, temporal users, one room at time per user, Preconfigured rooms selection. | | | 1 |  |
@@ -192,11 +201,12 @@ Endpoints to consume the Chat services:
 | 4 | Users can chat in multiple rooms at same time |  |  |  |  |
 | 5 | Improve style & look
 | 5 | Users can signup and own their nickname |  |  |  |  |
-| 6 | Users can create own rooms |  |  |  |  |
+| 6 | Users can create own public rooms |  |  |  |  |
 | 7 | Admin can ban users |  |  |  |  |
 | 8 | Chats can be persisted in DB |  |  |  |  |
-| 9 | Add i18n |  |  |  | (*) Pending if implicit in Basic version |
-
+| 9 | Users can create own private rooms |  |  |  |  |
+| 10 | Users can directly send an email to communicate their private rooms |  |  |  |  |
+| 11 | Users can create own private rooms |  |  |  |  |
 
 
 # Sprint Backlog
@@ -209,7 +219,7 @@ Endpoints to consume the Chat services:
 
 
 
-## Sprint 0 - [27/03/2023]
+## Sprint 0 - [2023-10-27]
  
 | PBI | Task | Effort | Who | status | Comments |
 |-----|------|--------|-----|--------|----------|
@@ -217,7 +227,7 @@ Endpoints to consume the Chat services:
 | N/A | Research AWS. Lambda, Gateway, DynamoDB  | | Team | Done |  |
 | N/A | Sandbox AWS   | | Team |  |  |
 | N/A | Research WebSockets server side (Spring Boot) | | Dani | Done | |
-| N/A | Sandbox WebSockets server side (Spring Boot) | | Dani | Done | |
+| N/A | Sandbox WebSockets server side (Spring Boot) | | Dani | Done | Sandbox src: [chat-proto](https://github.com/daniel-training/chat-proto.git) <br/> (*) main & develop branch |
 | N/A | Research WebSockets client side (JS / React) | | Nico | Done | |
 | N/A | Sandbox WebSockets client side (JS / React) | | Nico | Done | |
 | N/A | Research Thymeleaf | | Jordi | Done | |
@@ -229,25 +239,65 @@ Endpoints to consume the Chat services:
 | N/A | Wiki complete TODO sections, provide TODO diagrams  | | Team |  | (*) Breakdown distributing assignments |
 
 
-## Sprint 1 - [03/11/2023]
+## Sprint 1 - [2023-11-03]
+
+### Goal
+
+>**Basic Chat with core funtionality**
+>
+> React, Thymeleft, Spring Boot, WebSockets and REST to provide Chat for multiple users. They can enter one room at a time and available rooms are provided as system default rooms. System default rooms are managed (CRUD) on the administration website. 
+
+### Time Table
+[TODO: Using the hour as a unit to estimate effort. Consider s,m,l,xl or fibo, but the sprints are very short with afew hours]
+
+|                    |     | Mon | Tue | Wed | Thu | Fri | TOTAL |
+|--------------------|-----|----:|----:|----:|----:|----:|------:|
+| **Nico Ogno**      | Class dev time <br /> Home dev time|  | <br /> 3h |  | <br /> 3h | <br /> 2h | **8h** |
+| **Daniel Vázquez** | Class dev time <br /> Home dev time | <br /> 2h | 1h <br /> 2h | <br /> 2h| 1.5h <br /> 2h | 1.5h <br /> 2h | **14h**  |
+| **TOTAL**          |  |  |  |   |   |   | **22h**  |   
+
+
+### Tasks
 
 | PBI | Task | Effort | Who | status | Comments |
-|-----|------|--------|-----|--------|----------|
+|-----|------|-------:|-----|--------|----------|
+| 1 | Implement Room and Message Models | 0.5h  | Dani |   |   |
+| 1 | Implement Controller for WebSocket | 0.5h | Dani |   |   |
+| 1 | Implement WebSocktet Configuration | 0.5h  | Dani |   |   |
+| 1 | Implement Room Controller CRUD Admin website  | 1h  | Dani  |   |   |
+| 1 | Implement Room Service CRUD Admin website | 2h | Dani |  |   |
+| 1 | Implement Room Repository CRUD Admin website  | 2h | Dani |   |   |
+| 1 | Create/Configure Chat DB on H2 DB | 1h  | Dani |   |   |
+| 1 | Create Table Rooms on DB  | 0.5h | Dani |   |   |
+| 3 | Implement Thymeleaf templates for Room CRUD Admin Website   | 4h  | Dani |   |   |
+| 2 | Define React Structure | 0.5h | Nico |   |   |
+| 2 | Implement App State management  | 2h | Nico |   |   |
+| 2 | Create Room and Message components | 2.5h  | Nico |   |   |
+| 2 | Connect React with Server | 1h | Nico |   |   |
+| 2 | Create Features and Functionalities | 2h | Nico |   |   |
+|   | **TOTAL** | **20h** |  |  |  |
 
 
 
-## Sprint 2 - [8/10/2023 ??  10/11/2023 ??]
+## Sprint 2 - [2023-11-10]
 
 | PBI | Task | Effort | Who | status | Comments |
-|-----|------|--------|-----|--------|----------|
+|-----|------|-------:|-----|--------|----------|
 
 
 
 # Roles
 
-|||
-|---|---|
-| SPA React Application | **Nico Ogno** |
-| Admin Website Thymeleaf | **Jordi C. Ruiz** |
-| Spring Boot Application | **Daniel Vázquez** |
+|Team from 2023-10-30 to 2023-11-10|||
+|---|---|---|
+| SPA React Application | **Nico Ogno** | |
+| Admin Website Thymeleaf | **Daniel Vázquez** | (*) Sprint 1 |
+| Spring Boot Application | **Daniel Vázquez** | |
+
+
+|Team from 2023-10-11 to 2023-10-30|||
+|---|---|---|
+| SPA React Application | **Nico Ogno** | |
+| Admin Website Thymeleaf | **Jordi C. Ruiz** | (*) Leaves 2023/10/30|
+| Spring Boot Application | **Daniel Vázquez** | |
 
