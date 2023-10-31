@@ -17,6 +17,25 @@ The purpose of this project is the creation of a chat system. The system is dist
 
 The communications of the chat functionality between the **React** client application and the **Spring Boot** server application are performed using **WebSockets**. While other data provision, such as the rooms predefined by the system, are delivered through a **REST API**. The administration website in **Thymeleaf** is implemented within the **Spring Boot** application that renders the pages based on **HTTP request/response** cycles.
 
+# Repositories
+
+Spring Boot Server Application. Thymeleaf Admin Website.
+
+```
+https://github.com/daniel-training/chat-cifo-java-2023
+```
+
+React Application
+
+```
+[TODO: React repo url ...]
+```
+
+Documentation
+
+```
+https://github.com/daniel-training/chat-cifo-java-2023/wiki
+```
 
 # Domain model
 
