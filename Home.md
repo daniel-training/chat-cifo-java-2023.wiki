@@ -94,27 +94,27 @@ Utilities are helper classes or methods that provide reusable functionalities to
 
 ```
     private long id; 
-    private String guid; 
+    private String uuid; 
     private String title;
     private String description;    
     private User owner;
-    // timeStamps
-    private Date createdAt; 
-    private Date updatedAt;       
+    private Instant createdAt; 
+    private Instant updatedAt;       
 ```
 
 ## User
 
 ```
     private long id; 
-    private String guid; 
+    private String uuid;   
+    private int role;  
     private String name;
     private String surname;
     private String nickname;
     private String email;   
-    // timeStamps
-    private Date createdAt; 
-    private Date updatedAt;
+    private boolean active;
+    private Instant createdAt; 
+    private Instant updatedAt;
    
 ```
 
@@ -122,12 +122,11 @@ Utilities are helper classes or methods that provide reusable functionalities to
 
 ```
     private long id; 
-    private String guid; 
+    private String uuid; 
     private User user;
     private Room room;
     private String content;   
-    // timeStamp
-    private Date createdAt;     
+    private Instant createdAt;     
 ```
 
 # DB diagram
@@ -280,14 +279,14 @@ Endpoints to consume the Chat services:
 
 | PBI | Task | Effort | Who | status | Comments |
 |-----|------|-------:|-----|--------|----------|
-| 1 | Implement Room and Message Models | 0.5h  | Dani |   |   |
+| 1 | Implement Room, Message and User Models | 0.5h  | Dani |   |   |
 | 1 | Implement Controller for WebSocket | 0.5h | Dani |   |   |
 | 1 | Implement WebSocktet Configuration | 0.5h  | Dani |   |   |
 | 1 | Implement Room Controller CRUD Admin website  | 1h  | Dani  |   |   |
 | 1 | Implement Room Service CRUD Admin website | 2h | Dani |  |   |
 | 1 | Implement Room Repository CRUD Admin website  | 2h | Dani |   |   |
 | 1 | Create/Configure Chat DB on H2 DB | 1h  | Dani |   |   |
-| 1 | Create Table Rooms on DB  | 0.5h | Dani |   |   |
+| 1 | Create Table Rooms and Users on DB  | 0.5h | Dani |   |   |
 | 3 | Implement Thymeleaf templates for Room CRUD Admin Website   | 4h  | Dani |   |   |
 | 2 | Define React Structure | 0.5h | Nico |   |   |
 | 2 | Implement App State management  | 2h | Nico |   |   |
