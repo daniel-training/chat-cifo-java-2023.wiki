@@ -107,7 +107,7 @@ Utilities are helper classes or methods that provide reusable functionalities to
 ```
     private long id; 
     private String uuid;   
-    private int role;  
+    private Role role;  
     private String name;
     private String surname;
     private String nickname;
