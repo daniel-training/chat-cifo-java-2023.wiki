@@ -201,7 +201,7 @@ Endpoints to consume the Chat services:
 | Verb | URL Pattern | Action |
 |------|-------------|--------|
 | GET | /rooms | rooms#index |
-| GET | /rooms/new | rooms#new |
+| GET | /rooms/new | rooms#getNew |
 | GET | /rooms/{id} | rooms#show |
 | POST | /rooms | rooms#create |
 | GET | /rooms/{id}/edit | rooms#edit |
