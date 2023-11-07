@@ -93,7 +93,7 @@ Utilities are helper classes or methods that provide reusable functionalities to
 ## Room 
 
 ```
-    private long id; 
+    private Long id; 
     private String uuid; 
     private String title;
     private String description;    
@@ -105,7 +105,7 @@ Utilities are helper classes or methods that provide reusable functionalities to
 ## User
 
 ```
-    private long id; 
+    private Long id; 
     private String uuid;   
     private Role role;  
     private String name;
@@ -121,7 +121,7 @@ Utilities are helper classes or methods that provide reusable functionalities to
 ## Message
 
 ```
-    private long id; 
+    private Long id; 
     private String uuid; 
     private User user;
     private Room room;
