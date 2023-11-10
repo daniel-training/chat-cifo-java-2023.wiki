@@ -1,9 +1,4 @@
 
----
-
-# D R A F T   -   D R A F T   -   D R A F T   -   D R A F T
-
----
 
 Welcome to the **Chat project** wiki!
 
@@ -213,9 +208,9 @@ Endpoints to consume the Chat services:
 # Product Backlog
 | Id | Item | Priority | Effort | Sprint | Status |
 |---:|------|----------|--------|:------:|--------|
-| 1 | Basic Spring Boot Application : WebSockets chat, REST API rooms, Admin Website Room CRUD | | | 1 |  |
-| 2 | Basic Chat React Application: WebSockets chat, temporal users, one room at time per user, Preconfigured rooms selection. | | | 1 |  |
-| 3 | Basic Admin Website: CRUD for chat system preconfigurated Rooms | | | 1 |  |
+| 1 | Basic Spring Boot Application : WebSockets chat, REST API rooms, Admin Website Room CRUD | | | 1 | done |
+| 2 | Basic Chat React Application: WebSockets chat, temporal users, one room at time per user, Preconfigured rooms selection. | | | 1 | done |
+| 3 | Basic Admin Website: CRUD for chat system preconfigurated Rooms | | | 1 | (*) Admin Website Role member leaves 2023/10/30 |
 | 4 | Users can chat in multiple rooms at same time |  |  |  |  |
 | 5 | Improve style & look
 | 5 | Users can signup and own their nickname |  |  |  |  |
@@ -225,6 +220,7 @@ Endpoints to consume the Chat services:
 | 9 | Users can create own private rooms |  |  |  |  |
 | 10 | Users can directly send an email to communicate their private rooms |  |  |  |  |
 | 11 | Users can create own private rooms |  |  |  |  |
+
 
 
 # Sprint Backlog
@@ -266,7 +262,7 @@ Endpoints to consume the Chat services:
 > React, Thymeleft, Spring Boot, WebSockets and REST to provide Chat for multiple users. They can enter one room at a time and available rooms are provided as system default rooms. System default rooms are managed (CRUD) on the administration website. 
 
 ### Time Table
-[TODO: Using the hour as a unit to estimate effort. Consider s,m,l,xl or fibo, but the sprints are very short with afew hours]
+[TODO: Using the hour as a unit to estimate effort. Consider s,m,l,xl or fibo, but we have no previous metrics to rely on and the sprints are very short with afew hours]
 
 |                    |     | Mon | Tue | Wed | Thu | Fri | TOTAL |
 |--------------------|-----|----:|----:|----:|----:|----:|------:|
@@ -279,28 +275,44 @@ Endpoints to consume the Chat services:
 
 | PBI | Task | Effort | Who | status | Comments |
 |-----|------|-------:|-----|--------|----------|
-| 1 | Implement Room, Message and User Models | 0.5h  | Dani |   |   |
-| 1 | Implement Controller for WebSocket | 0.5h | Dani |   |   |
-| 1 | Implement WebSocktet Configuration | 0.5h  | Dani |   |   |
-| 1 | Implement Room Controller CRUD Admin website  | 1h  | Dani  |   |   |
-| 1 | Implement Room Service CRUD Admin website | 2h | Dani |  |   |
-| 1 | Implement Room Repository CRUD Admin website  | 2h | Dani |   |   |
-| 1 | Create/Configure Chat DB on H2 DB | 1h  | Dani |   |   |
-| 1 | Create Table Rooms and Users on DB  | 0.5h | Dani |   |   |
-| 3 | Implement Thymeleaf templates for Room CRUD Admin Website   | 4h  | Dani |   |   |
-| 2 | Define React Structure | 0.5h | Nico |   |   |
-| 2 | Implement App State management  | 2h | Nico |   |   |
-| 2 | Create Room and Message components | 2.5h  | Nico |   |   |
-| 2 | Connect React with Server | 1h | Nico |   |   |
-| 2 | Create Features and Functionalities | 2h | Nico |   |   |
+| 1 | Implement Room, Message and User Models | 0.5h  | Dani | done  |   |
+| 1 | Implement Controller for WebSocket | 0.5h | Dani | done  |   |
+| 1 | Implement WebSocktet Configuration | 0.5h  | Dani | done  |   |
+| 1 | Implement Room Controller CRUD Admin website  | 1h  | Dani  |   | (*) Admin Website Role member leaves 2023/10/30. <br /> - Moving effort to REST API  |
+| 1 | Implement Room Service CRUD Admin website | 2h | Dani |  | (*) Admin Website Role member leaves 2023/10/30. <br /> - Moving effort to REST API |
+| 1 | Implement Room Repository CRUD Admin website  | 2h | Dani |   | (*) Admin Website Role member leaves 2023/10/30. <br /> - Moving effort to REST API |
+| 1 | Create/Configure Chat DB on H2 DB | 1h  | Dani | Done  |   |
+| 1 | Create Table Rooms and Users on DB  | 0.5h | Dani | Done  |   |
+| 3 | Implement Thymeleaf templates for Room CRUD Admin Website   | 4h  | Jordi |   | (*) Admin Website Role member leaves 2023/10/30  |
+| 2 | Define React Structure | 0.5h | Nico | done |   |
+| 2 | Implement App State management  | 2h | Nico | done  |   |
+| 2 | Create Room and Message components | 2.5h  | Nico | done  |   |
+| 2 | Connect React with Server | 1h | Nico | done  |   |
+| 2 | Create Features and Functionalities | 2h | Nico | Done  |   |
 |   | **TOTAL** | **20h** |  |  |  |
 
 
 
 ## Sprint 2 - [2023-11-10]
 
+### Goal
+
+>**Basic Chat with core funtionality**
+>
+> React with Stomp.js, Spring Boot REST api for room entity admin, database room, user, messages one-to-many relations. 
+
+### Time Table
+[TODO: To estimate effort consider s,m,l,xl or fibo, but we have no previous metrics to rely on and the sprints are very short with afew hours]
+
+
 | PBI | Task | Effort | Who | status | Comments |
 |-----|------|-------:|-----|--------|----------|
+| 1 | Implement dummy data utils |   | Dani | done  |   |
+| 1 | Implement REST API rooms |   | Dani | done  |   |
+| 1 | Implement room, user, message database one-to-may relations  |   | Dani | done  |   |
+| 1 | Documentation, UML , maintain and enhance sections |   | Dani |   |   |
+| 2 | Implement react app with Stomp.js  |  | Nico | done  |
+| 2 | Documentation, room REST API with postman  |  | Nico |   |
 
 
 
@@ -309,7 +321,7 @@ Endpoints to consume the Chat services:
 |Team from 2023-10-30 to 2023-11-10|||
 |---|---|---|
 | SPA React Application | **Nico Ogno** | |
-| Admin Website Thymeleaf | **Daniel Vázquez** | (*) Sprint 1 |
+| Admin Website Thymeleaf | **Team** | |
 | Spring Boot Application | **Daniel Vázquez** | |
 
 
