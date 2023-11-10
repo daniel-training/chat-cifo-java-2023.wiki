@@ -37,7 +37,7 @@ https://github.com/daniel-training/chat-cifo-java-2023/wiki
 [!][TODO: insert the Domain model diagram]
 
 # Sequence diagrams 
-[!][TODO: interesting for cases of creating nickname and/or room/channel. And for the connection/subscription to a room/channel]
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_sequence_diagram.png)
 
 # Navigation diagram
 [!][TODO: Thymeleaf Admin website navigation]
