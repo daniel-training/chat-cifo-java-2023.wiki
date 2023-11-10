@@ -23,7 +23,7 @@ https://github.com/daniel-training/chat-cifo-java-2023
 React Application
 
 ```
-[TODO: React repo url ...]
+https://github.com/NicoOgno/chat_client_React_StompJs
 ```
 
 Documentation
@@ -187,7 +187,7 @@ Endpoints to consume the Chat services:
 
 ### Room CRUD
 
-room.json file for the POST test:
+**room.json** file for the POST create test:
 ```
 @room.json
 {
@@ -202,7 +202,7 @@ room.json file for the POST test:
 ```
 
 
-room_patch.json file for the PATCH test:
+**room_patch.json** file for the PATCH update test:
 ```
 
 {
