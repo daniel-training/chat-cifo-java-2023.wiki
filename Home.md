@@ -43,7 +43,8 @@ https://github.com/daniel-training/chat-cifo-java-2023/wiki
 [!][TODO: Thymeleaf Admin website navigation]
 
 # Class diagram
-![](resources/wiki/images/uml_class_diagram.png)
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_class_diagram.png)
+
 
 # Functionalities
 [!] [TODO]
