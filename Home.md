@@ -43,7 +43,7 @@ https://github.com/daniel-training/chat-cifo-java-2023/wiki
 [!][TODO: Thymeleaf Admin website navigation]
 
 # Class diagram
-[!][TODO: class diagram]
+![](/resources/wiki/images/uml_class_diagram.png)
 
 # Functionalities
 [!] [TODO]
@@ -88,35 +88,38 @@ Utilities are helper classes or methods that provide reusable functionalities to
 ## Room 
 
 ```
-    private Long id; 
-    private String uuid; 
-    private String title;
-    private String description;    
-    private User owner;
-    private Instant createdAt; 
-    private Instant updatedAt;       
+    private long id 
+    private String uuid
+    private String title
+    private String description
+    private User owner
+    private Instant createdAt
+    private Instant updatedAt
+    private List<Message> messages 
 ```
 
 ## User
 
 ```
-    private Long id; 
-    private String uuid;   
-    private Role role;  
-    private String name;
-    private String surname;
-    private String nickname;
-    private String email;   
-    private boolean active;
-    private Instant createdAt; 
-    private Instant updatedAt;
+    private long id
+    private String uuid
+    private Role role 
+    private String name
+    private String surname
+    private String nickname
+    private String email
+    private boolean active
+    private Instant createdAt
+    private Instant updatedAt
+    private List<Room> rooms
+    private List<Message> messages
    
 ```
 
 ## Message
 
 ```
-    private Long id; 
+    private long id; 
     private String uuid; 
     private User user;
     private Room room;
