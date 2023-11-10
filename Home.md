@@ -187,29 +187,6 @@ Endpoints to consume the Chat services:
 
 ### Room CRUD
 
-**room.json** file for the POST create test:
-```
-@room.json
-{
-    "id":null,
-    "uuid":null,
-    "title":"Nature",
-    "description":null,
-    "owner":null,
-    "createdAt":null,
-    "updatedAt":null
-}
-```
-
-
-**room_patch.json** file for the PATCH update test:
-```
-
-{
-    "title":"Code",
-    "description":"Love Code!!!!"
-}
-```
 
 **GET all rooms**
 ```
@@ -227,11 +204,34 @@ curl -v http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
 ```
 
 **POST room create**
+
+**room.json** file for the POST create test:
+```
+{
+    "id":null,
+    "uuid":null,
+    "title":"Nature",
+    "description":null,
+    "owner":null,
+    "createdAt":null,
+    "updatedAt":null
+}
+```
+
 ```
 curl -v -d @room.json -H 'Content-Type: application/json' -X POST http://localhost:8080/api/v1/rooms
 ```
 
 **PATCH room update**
+
+**room_patch.json** file for the PATCH update test:
+```
+
+{
+    "title":"Code",
+    "description":"Love Code!!!!"
+}
+```
 ```
 curl -v -d @room_patch.json -H 'Content-Type: application/json' -X PATCH http://localhost:8080/api/v1/rooms/2
 ```
@@ -343,10 +343,10 @@ curl -v -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f
 | 1 | Implement Controller for WebSocket | 0.5h | Dani | done  |   |
 | 1 | Implement WebSocktet Configuration | 0.5h  | Dani | done  |   |
 | 1 | Implement Room Controller CRUD Admin website  | 1h  | Dani  |   | (*) Admin Website Role member leaves 2023/10/30. <br /> - Moving effort to REST API  |
-| 1 | Implement Room Service CRUD Admin website | 2h | Dani |  | (*) Admin Website Role member leaves 2023/10/30. <br /> - Moving effort to REST API |
-| 1 | Implement Room Repository CRUD Admin website  | 2h | Dani |   | (*) Admin Website Role member leaves 2023/10/30. <br /> - Moving effort to REST API |
+| 1 | Implement Room Service CRUD  | 2h | Dani | done |  |
+| 1 | Implement Room Repository CRUD   | 2h | Dani | done  |  |
 | 1 | Create/Configure Chat DB on H2 DB | 1h  | Dani | Done  |   |
-| 1 | Create Table Rooms and Users on DB  | 0.5h | Dani | Done  |   |
+| 1 | Create Table Rooms, Users and Messages on DB  | 0.5h | Dani | Done  |   |
 | 3 | Implement Thymeleaf templates for Room CRUD Admin Website   | 4h  | Jordi |   | (*) Admin Website Role member leaves 2023/10/30  |
 | 2 | Define React Structure | 0.5h | Nico | done |   |
 | 2 | Implement App State management  | 2h | Nico | done  |   |
@@ -374,9 +374,9 @@ curl -v -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f
 | 1 | Implement dummy data utils |   | Dani | done  |   |
 | 1 | Implement REST API rooms |   | Dani | done  |   |
 | 1 | Implement room, user, message database one-to-may relations  |   | Dani | done  |   |
-| 1 | Documentation, UML , maintain and enhance sections |   | Dani |   |   |
+| 1 | Documentation, UML , maintain and enhance sections |   | Dani | done  |   |
 | 2 | Implement react app with Stomp.js  |  | Nico | done  |
-| 2 | Documentation, room REST API with postman  |  | Nico |   |
+
 
 
 
