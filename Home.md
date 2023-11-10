@@ -182,18 +182,78 @@ Endpoints to consume the Chat services:
 [!][TODO: Considere use WebSockets to populate default system rooms instead of using REST API]
 
 
-## REST API 
+## REST API Endpints
 [!][TODO REST API for some aux operations, for example expose a list of default system rooms, but consider to implement this aux solutions using WebSockets]
+
+### Room CRUD
+
+room.json file for the POST test:
+```
+@room.json
+{
+    "id":null,
+    "uuid":null,
+    "title":"Nature",
+    "description":null,
+    "owner":null,
+    "createdAt":null,
+    "updatedAt":null
+}
+```
+
+
+room_patch.json file for the PATCH test:
+```
+
+{
+    "title":"Code",
+    "description":"Love Code!!!!"
+}
+```
+
+**GET all rooms**
+```
+curl -v http://localhost:8080/api/v1/rooms
+```
+
+**GET room with id 6**
+```
+curl -v http://localhost:8080/api/v1/rooms/6
+```
+
+**GET room with uuid f9f270d2-7879-4ae8-b2da-87f16108df55**
+```
+curl -v http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
+```
+
+**POST room create**
+```
+curl -v -d @room.json -H 'Content-Type: application/json' -X POST http://localhost:8080/api/v1/rooms
+```
+
+**PATCH room update**
+```
+curl -v -d @room_patch.json -H 'Content-Type: application/json' -X PATCH http://localhost:8080/api/v1/rooms/2
+```
+
+**DELETE room delete with id 53**
+```
+curl -v -X DELETE http://localhost:8080/api/v1/rooms/53
+``````
+
+**DELETE room delete with uuid f9f270d2-7879-4ae8-b2da-87f16108df55**
+```
+curl -v -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
+``````
 
 
 ## Website Endpoints 
-[!][NOTE: Website Endpoit vs Website routes, best in Spring boot Wolrd????]
 
 ### Common 
 
 | Verb | URL Pattern | Action |
 |------|-------------|--------|
-| GET | / | Admin home page|
+| GET | /admin | Admin home page|
 
 ### Rooms CRUD
 
