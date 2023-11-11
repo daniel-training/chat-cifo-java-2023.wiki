@@ -34,7 +34,7 @@ https://github.com/daniel-training/chat-cifo-java-2023/wiki
 
 # Domain model
 
-[!][TODO: insert the Domain model diagram]
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_domain_diagram.png)
 
 # Sequence diagrams 
 
@@ -423,6 +423,7 @@ curl -v -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f
 ### Time Table
 [TODO: To estimate effort consider s,m,l,xl or fibo, but we have no previous metrics to rely on and the sprints are very short with afew hours]
 
+### Tasks
 
 | PBI | Task | Effort | Who | status | Comments |
 |-----|------|-------:|-----|--------|----------|
