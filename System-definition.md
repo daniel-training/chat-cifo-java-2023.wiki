@@ -60,6 +60,7 @@ Users in the chat room will receive the messages that participants send to the c
 ### FN-6 Disconnect from a chat room
 Through an action, such as clicking a button or a link, the user will leave the chat room in which he/she is. Then the user is unsubscribed from the chat room and can no longer participate by sending or receiving messages.
 
+[TODO: ... ppending,  must be completed with the rest of functionalities]
 
 
 # Sequence diagrams 
