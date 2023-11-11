@@ -185,9 +185,8 @@ Utilities are helper classes or methods that provide reusable functionalities to
 ```
 
 # DB diagram
-[!][NOTE: DB diagram or ER diagram]
 
-[!][TODO: ...]
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_database_diagram.png)
 
 
 # Endpoints
