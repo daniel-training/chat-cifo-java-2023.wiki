@@ -70,13 +70,37 @@ The **user** role are for users who have registered to use the application, this
 
 **Guest** users are temporary users who use the chat application without registering, they leaves active and lost their nickname when the user closes the application or connection or when a chat inactivity policy is reached.
 
+Registered users will be able to manage their accounts through the user profile management options of the admin website.
+
+The chat system, its rooms and user accounts will be managed by the administrator user through the admin web.
+
 # Functionalities
-
-
 
 ## Chat
 
+### FN-1 Guest user sets a nickname
 
+In the chat client, a guest user enters the nickname to be used temporarily during his chat session. The system will check if the nickname is already in use and if it is available it will allow him to use it.
+
+### FN-2 Selecting a chat room
+
+The user selects a chat room in which he/she wants to participate from the list of chat rooms available at that time.
+
+### FN-3 Connect to a chat room
+
+Through an action, like clicking a button or link, the user enters the selected chat room using the established nickname. From that moment on the user is subscribed to the chat room and can participate by sending and receiving messages.
+
+### FN-4 Send a message
+
+Within a chat room, the user can send messages. He will have a place to enter a text and a button to send the message.
+
+The message will be delivered to the server that will incorporate the user as sender in the message and broadcast it to all the participants subscribed to the chat room.
+
+### FN-5 Receive messages
+Users in the chat room will receive the messages that participants send to the chat room. These messages will appear in the chat conversation area, where the messages will be displayed sequentially.
+
+### FN-6 Disconnect from a chat room
+Through an action, such as clicking a button or a link, the user will leave the chat room in which he/she is. Then the user is unsubscribed from the chat room and can no longer participate by sending or receiving messages.
 
 
 
