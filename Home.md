@@ -103,11 +103,13 @@ Users in the chat room will receive the messages that participants send to the c
 Through an action, such as clicking a button or a link, the user will leave the chat room in which he/she is. Then the user is unsubscribed from the chat room and can no longer participate by sending or receiving messages.
 
 
-
 # Domains
-[!][TODO: Sockets are routed to @Controller class, but detail pub/sub pattern and the messageBroker]
 
-[!][NOTE: Domains vs Architecture Layer vs Project structure]
+## Configuration
+
+Confituration are specialiced clases that specifies the configuration of the Spring Boot application and their services. For example it stablishes the broker setup for the WebSocket service in several aspects like their security configuration, the connection endpoint or the prefixes of endpoints for susbribe/publish and for send messages.
+
+Configuration Classes implements specific interfaces for specialized configuration areas, and it is an alternative to the configuration implemented and expressed via XML.
 
 ## RestController
 
