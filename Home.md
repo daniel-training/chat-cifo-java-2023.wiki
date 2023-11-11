@@ -16,21 +16,18 @@ The communications of the chat functionality between the **React** client applic
 
 Spring Boot Server Application. Thymeleaf Admin Website.
 
-```
-https://github.com/daniel-training/chat-cifo-java-2023
-```
+[https://github.com/daniel-training/chat-cifo-java-2023](https://github.com/daniel-training/chat-cifo-java-2023)
+
+
 
 React Application
 
-```
-https://github.com/NicoOgno/chat_client_React_StompJs
-```
+[https://github.com/NicoOgno/chat_client_React_StompJs](https://github.com/NicoOgno/chat_client_React_StompJs)
+
 
 Documentation
 
-```
-https://github.com/daniel-training/chat-cifo-java-2023/wiki
-```
+[https://github.com/daniel-training/chat-cifo-java-2023/wiki](https://github.com/daniel-training/chat-cifo-java-2023/wiki)
 
 
 
