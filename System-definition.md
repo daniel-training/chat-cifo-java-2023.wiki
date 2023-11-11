@@ -1,1 +1,307 @@
-# System definition
+
+# System description
+
+**Users** have chat conversations in places called chat **rooms**. When one user sends a **message** in the chat room, all users in that same chat room receive the message. Additionally a user can open a private chat room with another user in the same chat room and have one-to-one conversations.
+
+There are three types of chat rooms: default chat rooms provided by  by the chat system, chat rooms created by users and private user-to-user chat rooms. In turn, these chat rooms are either persistent or temporary.
+
+In the system there are four types of users represented by  the following roles:
+
+- **SYSTEM**: role for the special "system" user.
+- **ADMIN**: role for Admin users authorized to manage Application Admin Website.
+- **USER**: role for registered users that uses the application.
+- **GUEST**: role for temporal guest users that uses the application without registering.
+
+**System** is the role for the special user system, who owns entities like default chat rooms and performs operations from the system application point of view. 
+
+The **admin** role is assigned to admin users that are authorized to manage the Chat Admin Website. 
+
+The **user** role are for users who have registered to use the application, this gives the user some advantages for the application use, as reserved nickname and create their own chat rooms 
+
+**Guest** users are temporary users who use the chat application without registering, they leaves active and lost their nickname when the user closes the application or connection or when a chat inactivity policy is reached.
+
+Registered users will be able to manage their accounts through the user profile management options of the admin website.
+
+The chat system, its rooms and user accounts will be managed by the administrator user through the admin web.
+
+
+
+# Domain model
+
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_domain_diagram.png)
+
+
+
+# Functionalities
+
+## Chat
+
+### FN-1 Guest user sets a nickname
+
+In the chat client, a guest user enters the nickname to be used temporarily during his chat session. The system will check if the nickname is already in use and if it is available it will allow him to use it.
+
+### FN-2 Selecting a chat room
+
+The user selects a chat room in which he/she wants to participate from the list of chat rooms available at that time.
+
+### FN-3 Connect to a chat room
+
+Through an action, like clicking a button or link, the user enters the selected chat room using the established nickname. From that moment on the user is subscribed to the chat room and can participate by sending and receiving messages.
+
+### FN-4 Send a message
+
+Within a chat room, the user can send messages. He will have a place to enter a text and a button to send the message.
+
+The message will be delivered to the server that will incorporate the user as sender in the message and broadcast it to all the participants subscribed to the chat room.
+
+### FN-5 Receive messages
+Users in the chat room will receive the messages that participants send to the chat room. These messages will appear in the chat conversation area, where the messages will be displayed sequentially.
+
+### FN-6 Disconnect from a chat room
+Through an action, such as clicking a button or a link, the user will leave the chat room in which he/she is. Then the user is unsubscribed from the chat room and can no longer participate by sending or receiving messages.
+
+
+
+# Sequence diagrams 
+
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_sequence_diagram.png)
+
+
+
+
+# Domains
+
+## Configuration
+
+Confituration are specialiced clases that specifies the configuration of the Spring Boot application and their services. For example it stablishes the broker setup for the WebSocket service in several aspects like their security configuration, the connection endpoint or the prefixes of endpoints for susbribe/publish and for send messages.
+
+Configuration Classes implements specific interfaces for specialized configuration areas, and it is an alternative to the configuration implemented and expressed via XML.
+
+## RestController
+
+In a Spring Boot application, the RestController acts as the presentation layer responsible for handling incoming HTTP requests. It receives requests from clients, processes them, and returns responses as RESTful web services. This component typically maps HTTP methods (GET, POST, PUT, DELETE) to specific methods and serves as a bridge between the client and the application's core logic.
+
+## Controller
+The Controller in Spring Boot serves as the intermediary between the user interface (e.g., a web page) and the application's backend.
+
+It processes user input, triggers corresponding actions, and orchestrates the flow of data. Controllers often contain business logic and route requests to the appropriate services for further processing.
+
+## Service
+The Service layer encapsulates the application's core business logic and domain-specific operations. 
+
+It serves as the intermediary between controllers and repositories, handling the application's high-level functionality. Services are responsible for implementing and managing the business rules and application-specific operations, ensuring separation of concerns within the application.
+
+## Repository
+The Repository layer in Spring Boot is responsible for data access and database interactions. It abstracts the underlying data source (e.g., a database) and provides methods for CRUD operations.
+
+It typically uses technologies like JPA, Hibernate, or Spring Data to simplify data access and management, promoting database abstraction and data integrity.
+
+## Model
+The Model represents the data structure of the application, defining the object's attributes and relationships. It often corresponds to database entities and is used for data storage and retrieval.
+
+In Spring Boot, Models are often annotated with JPA or Hibernate annotations to facilitate database mapping and object-relational mapping (ORM).
+
+
+## Utilities
+Utilities are helper classes or methods that provide reusable functionalities to various parts of the application. In Spring Boot, utilities can encompass a wide range of tasks, such as data validation, date/time formatting, encryption, or custom data transformations. They help streamline code, improve code reusability, and enhance the overall maintainability of the application.
+
+
+
+# Navigation diagram
+
+[!][TODO: Thymeleaf Admin website navigation]
+
+
+
+# Model
+
+## Room 
+
+```
+    private long id 
+    private String uuid
+    private String title
+    private String description
+    private User owner
+    private Instant createdAt
+    private Instant updatedAt
+    private List<Message> messages 
+```
+
+## User
+
+```
+    private long id
+    private String uuid
+    private Role role 
+    private String name
+    private String surname
+    private String nickname
+    private String email
+    private boolean active
+    private Instant createdAt
+    private Instant updatedAt
+    private List<Room> rooms
+    private List<Message> messages
+   
+```
+
+## Message
+
+```
+    private long id; 
+    private String uuid; 
+    private User user;
+    private Room room;
+    private String content;   
+    private Instant createdAt;     
+```
+
+
+
+# Class diagram
+
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_class_diagram.png)
+
+
+
+
+# DB diagram
+
+![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_database_diagram.png)
+
+
+
+# Endpoints
+
+## WebSockets
+
+- Register/Connect to the Chat WebSocket service (handshake)
+
+    (*) use the `ws` protocol to request the WebSocket connection
+
+```
+/chat-websocket-service
+
+```
+Examples:
+
+```
+ws://exampledomain.com/chat-websocket-service
+```
+```
+ws://localhost:8080/chat-websocket-service
+```
+
+Endpoints to consume the Chat services:
+
+
+- Publish/Subscribe (broadcast to multiple consumers)
+
+```
+/topic/{room}
+```
+
+- Point to Point (unique consumer)
+
+```
+/queue/{room}
+```
+
+- Send message
+
+```
+/app/chat/{room}
+```
+
+
+[!][TODO: Considere use WebSockets to populate default system rooms instead of using REST API]
+
+
+## REST API Endpints
+[!][TODO REST API for some aux operations, for example expose a list of default system rooms, but consider to implement this aux solutions using WebSockets]
+
+### Room CRUD
+
+
+**GET all rooms**
+```
+curl -v http://localhost:8080/api/v1/rooms
+```
+
+**GET room with id 6**
+```
+curl -v http://localhost:8080/api/v1/rooms/6
+```
+
+**GET room with uuid f9f270d2-7879-4ae8-b2da-87f16108df55**
+```
+curl -v http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
+```
+
+**POST room create**
+
+**room.json** file for the POST create test:
+```
+{
+    "id":null,
+    "uuid":null,
+    "title":"Nature",
+    "description":null,
+    "owner":null,
+    "createdAt":null,
+    "updatedAt":null
+}
+```
+
+```
+curl -v -d @room.json -H 'Content-Type: application/json' -X POST http://localhost:8080/api/v1/rooms
+```
+
+**PATCH room update**
+
+**room_patch.json** file for the PATCH update test:
+```
+
+{
+    "title":"Code",
+    "description":"Love Code!!!!"
+}
+```
+```
+curl -v -d @room_patch.json -H 'Content-Type: application/json' -X PATCH http://localhost:8080/api/v1/rooms/2
+```
+
+**DELETE room delete with id 53**
+```
+curl -v -X DELETE http://localhost:8080/api/v1/rooms/53
+``````
+
+**DELETE room delete with uuid f9f270d2-7879-4ae8-b2da-87f16108df55**
+```
+curl -v -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
+``````
+
+
+## Website Endpoints 
+
+### Common 
+
+| Verb | URL Pattern | Action |
+|------|-------------|--------|
+| GET | /admin | Admin home page|
+
+### Rooms CRUD
+
+| Verb | URL Pattern | Action |
+|------|-------------|--------|
+| GET | /rooms | rooms#index |
+| GET | /rooms/new | rooms#getNew |
+| GET | /rooms/{id} | rooms#show |
+| POST | /rooms | rooms#create |
+| GET | /rooms/{id}/edit | rooms#edit |
+| PATCH | /rooms/{id} | rooms#update |
+| DELETE | /rooms/{id} | rooms#destroy |
+
+
+
