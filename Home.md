@@ -37,17 +37,47 @@ https://github.com/daniel-training/chat-cifo-java-2023/wiki
 [!][TODO: insert the Domain model diagram]
 
 # Sequence diagrams 
+
 ![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_sequence_diagram.png)
 
 # Navigation diagram
+
 [!][TODO: Thymeleaf Admin website navigation]
 
 # Class diagram
+
 ![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/uml_class_diagram.png)
 
 
+# System description
+
+**Users** have chat conversations in spaces called chat **rooms**. When one user sends a **message** in the chat room, all users in that same chat room receive the message. Additionally a user can open a private chat room with another user in the same chat room and have one-to-one conversations.
+
+There are three types of chat rooms: default chat rooms provided by  by the chat system, chat rooms created by users and private user-to-user chat rooms. In turn, these chat rooms are either persistent or temporary.
+
+In the system there are four types of users represented by  the following roles:
+
+- **SYSTEM**: role for the special "system" user.
+- **ADMIN**: role for Admin users authorized to manage Application Admin Website.
+- **USER**: role for registered users that uses the application.
+- **GUEST**: role for temporal guest users that uses the application without registering.
+
+**System** is the role for the special user system, who owns entities like default chat rooms and performs operations from the system application point of view. 
+
+The **admin** role is assigned to admin users that are authorized to manage the Chat Admin Website. 
+
+The **user** role are for users who have registered to use the application, this gives the user some advantages for the application use, as reserved nickname and create their own chat rooms 
+
+**Guest** users are temporary users who use the chat application without registering, they leaves active and lost their nickname when the user closes the application or connection or when a chat inactivity policy is reached.
+
 # Functionalities
-[!] [TODO]
+
+
+
+## Chat
+
+
+
 
 
 # Domains
