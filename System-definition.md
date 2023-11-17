@@ -3,7 +3,7 @@
 
 **Users** have chat conversations in places called chat **rooms**. When one user sends a **message** in the chat room, all users in that same chat room receive the message. Additionally a user can open a private chat room with another user in the same chat room and have one-to-one conversations.
 
-There are three types of chat rooms: default chat rooms provided by  by the chat system, chat rooms created by users and private user-to-user chat rooms. In turn, these chat rooms are either persistent or temporary.
+There are three types of chat rooms: default chat rooms provided by the chat system, chat rooms created by users and private user-to-user chat rooms. In turn, these chat rooms are either persistent or temporary.
 
 In the system there are four types of users represented by  the following roles:
 
@@ -60,7 +60,55 @@ Users in the chat room will receive the messages that participants send to the c
 ### FN-6 Disconnect from a chat room
 Through an action, such as clicking a button or a link, the user will leave the chat room in which he/she is. Then the user is unsubscribed from the chat room and can no longer participate by sending or receiving messages.
 
-[TODO: ... ppending,  must be completed with the rest of functionalities]
+### FN-7 User sign-up
+An user can sign-up to the chat system providing an email, nickname, name, surname and password. The registered user gain privileges like a reserved nickname and the ability to create their own public rooms.
+
+### FN-8 User sign-in
+An registered user can sign-in in the chat system, to load their nickname and set active the options to create new chat rooms.
+
+### FN-9 Forgot password recovery 
+An registered user can recover their access from a password forgot by a process of sending email to user registered email with temporal access to set a new password.
+
+### FN-10 User can manage their profile
+An registerd user can manage their profile data: name, surname, nickname, password.
+
+### FN-11 Multi chat room selector
+The users can chat in multiple chats rooms simultaneously. Only a chat room view are active at time, but all others chat rooms are connected and receiving messages from others users.
+
+### FN-12 Registered user can create their own chat rooms
+Options and controls that let user to create a chat room, providing the title and description, and adding it into the list of available chat rooms making it available for the other users.
+The system will check for the uniqueness of the title chat room.
+
+### FN-13 Admin Web site
+The chat system has an Admin Web Site from which the admins users can manage the chat system options and functionalities like manage chat rooms, registered users, messages or logs.
+
+### FN-14 The admin user can access to the admin web site
+An admin use can access to the Admin Web Site. There are a default admin user setup in the system. Only the default admin user can create other admin users.
+
+### FN-15 The default admin user manage the other admin users
+The default admin user can create other admin users, modify or deactivate admins users.
+
+### FN-16 The admin users manage their profile 
+The admin user can edit their name, surname, email, password.
+
+### FN-17 The admins users manage registered users
+The admin users can ban/deactivate registered users.
+
+### FN-18 The admin users manage system chat rooms
+The admin users can create, modify and deactivate system chat rooms. The rooms created by the admin user are owned by the *System* user.
+
+### FN-19 The admin users view messages
+The admin can see the messages stored in database.
+
+### FN-20 System log
+A log system of main activities in the system.
+
+### FN-21 The admin users view System log
+The admin can review the system log
+
+
+
+
 
 
 # Sequence diagrams 

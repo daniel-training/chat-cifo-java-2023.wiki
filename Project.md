@@ -25,12 +25,15 @@
 | 4 | Users can chat in multiple rooms at same time |  |  |  |  |
 | 5 | Improve style & look
 | 5 | Users can signup and own their nickname |  |  |  |  |
-| 6 | Users can create own public rooms |  |  |  |  |
+| 6 | Users can create own "public" rooms |  |  |  |  |
 | 7 | Admin can ban users |  |  |  |  |
 | 8 | Chats can be persisted in DB |  |  |  |  |
-| 9 | Users can create own private rooms |  |  |  |  |
-| 10 | Users can directly send an email to communicate their private rooms |  |  |  |  |
-| 11 | Users can create own private rooms |  |  |  |  |
+| 9 | Users can create private one-to-one rooms to chat directly with other user of the active chat room.
+| 10 | Users can create own "private" rooms |  |  |  |  |
+| 11 | Users can directly send an email to communicate their private rooms |  |  |  |  |
+
+
+
 
 
 
