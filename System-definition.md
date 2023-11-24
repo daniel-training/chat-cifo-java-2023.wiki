@@ -9,20 +9,25 @@ In the system there are four types of users represented by  the following roles:
 
 - **SYSTEM**: role for the special "system" user.
 - **ADMIN**: role for Admin users authorized to manage Application Admin Website.
-- **USER**: role for registered users that uses the application.
-- **GUEST**: role for temporal guest users that uses the application without registering.
+- **USER**: role for registered users that uses the chat application.
+- ~~**GUEST**: role for temporal guest users that uses the application without registering.~~
+**FACILITATOR**: role for registered users that acts as facilitator. dynamize the conversations..
 
 **System** is the role for the special user system, who owns entities like default chat rooms and performs operations from the system application point of view. 
 
 The **admin** role is assigned to admin users that are authorized to manage the Chat Admin Website. 
 
-The **user** role are for users who have registered to use the application, this gives the user some advantages for the application use, as reserved nickname and create their own chat rooms 
+The **user** role are for users who have registered to use the chat application.
 
-**Guest** users are temporary users who use the chat application without registering, they leaves active and lost their nickname when the user closes the application or connection or when a chat inactivity policy is reached.
+~~**Guest** users are temporary users who use the chat application without registering, they leaves active and lost their nickname when the user closes the application or connection or when a chat inactivity policy is reached.~~
 
-Registered users will be able to manage their accounts through the user profile management options of the admin website.
+The **facilitator** is the user role that creates chat rooms for **users** and participates in these chat rooms to energize conversations.
 
-The chat system, its rooms and user accounts will be managed by the administrator user through the admin web.
+Registered users will be able to manage their accounts through the user profile management options.
+
+Registered facilitators will be able to manage their accounts through the user profile management options.
+
+The chat system, its rooms and user accounts will be managed by the administrator user through the admin web site.
 
 
 
@@ -36,9 +41,9 @@ The chat system, its rooms and user accounts will be managed by the administrato
 
 ## Chat
 
-### FN-1 Guest user sets a nickname
+~~### FN-1 Guest user sets a nickname~~
 
-In the chat client, a guest user enters the nickname to be used temporarily during his chat session. The system will check if the nickname is already in use and if it is available it will allow him to use it.
+~~In the chat client, a guest user enters the nickname to be used temporarily during his chat session. The system will check if the nickname is already in use and if it is available it will allow him to use it.~~
 
 ### FN-2 Selecting a chat room
 
@@ -61,13 +66,13 @@ Users in the chat room will receive the messages that participants send to the c
 Through an action, such as clicking a button or a link, the user will leave the chat room in which he/she is. Then the user is unsubscribed from the chat room and can no longer participate by sending or receiving messages.
 
 ### FN-7 User sign-up
-An user can sign-up to the chat system providing an email, nickname, name, surname and password. The registered user gain privileges like a reserved nickname and the ability to create their own public rooms.
+An user can sign-up to the chat system providing an email, nickname, name, surname and password. The nickname is reserved for use by this user.
 
 ### FN-8 User sign-in
-An registered user can sign-in in the chat system, to load their nickname and set active the options to create new chat rooms.
+An registered user can sign-in in the chat system, to load their nickname.
 
 ### FN-9 Forgot password recovery 
-An registered user can recover their access from a password forgot by a process of sending email to user registered email with temporal access to set a new password.
+An registered user or registered facilitator, can recover their access from a password forgot by a process of sending email to user registered email with temporal access to set a new password.
 
 ### FN-10 User can manage their profile
 An registerd user can manage their profile data: name, surname, nickname, password.
@@ -106,8 +111,14 @@ A log system of main activities in the system.
 ### FN-21 The admin users view System log
 The admin can review the system log
 
+### FN-22 Facitator sign-up
+An Facilitator can sign-up to the chat system providing an email, nickname, name, surname and password. The nickname is reserved for use by this facilitator user. The account is disabled by default, until an Administrator user authorizes access.
 
+### FN-23 Facilitator sign-in
+An registered facilitator user that has been authorized by the administrator user can sign-in in the chat system, to load their nickname and set active the options to create new chat rooms.
 
+### FN-24 Facilitator can manage their profile
+An registerd user can manage their profile data: name, surname, nickname, password.
 
 
 
@@ -330,6 +341,69 @@ curl -v -X DELETE http://localhost:8080/api/v1/rooms/53
 ```
 curl -v -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
 ``````
+
+### User CRUD
+
+
+**GET all Users**
+```
+curl -v http://localhost:8080/api/v1/users
+```
+
+**GET user with id 8**
+```
+curl -v http://localhost:8080/api/v1/users/8
+```
+
+**GET user with uuid d27870e8-7da9-4168-b2d7-85fa61b8ef42**
+```
+curl -v http://localhost:8080/api/v1/users/d27870e8-7da9-4168-b2d7-85fa61b8ef42
+```
+
+**POST user create**
+
+**user.json** file for the POST create test:
+```
+{
+    "id":null,
+    "uuid":null,
+    "role":"null",
+    "name":"null",
+    "surname":null,
+    "nickname":null,
+    "email":null
+}
+```
+
+```
+curl -v -d @user.json -H 'Content-Type: application/json' -X POST http://localhost:8080/api/v1/users
+```
+
+**PATCH user update**
+
+**user_patch.json** file for the PATCH update test:
+```
+
+{
+    "name":"David",
+    "surname":"Rosemary"
+}
+```
+```
+curl -v -d @user_patch.json -H 'Content-Type: application/json' -X PATCH http://localhost:8080/api/v1/users/6
+```
+
+**DELETE user delete with id 27**
+```
+curl -v -X DELETE http://localhost:8080/api/v1/users/27
+``````
+
+**DELETE user delete with uuid d27870e8-7da9-4168-b2d7-85fa61b8ef42**
+```
+curl -v -X DELETE http://localhost:8080/api/v1/users/d27870e8-7da9-4168-b2d7-85fa61b8ef42
+``````
+
+
 
 
 ## Website Endpoints 

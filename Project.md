@@ -39,6 +39,9 @@
 | 9 | Users can create private one-to-one rooms to chat directly with other user of the active chat room.
 | 10 | Users can create own "private" rooms |  |  |  |  |
 | 11 | Users can directly send an email to communicate their private rooms |  |  |  |  |
+| 12 | *(Yo Antonia quiero hablar con personas con las que tenga alguna afinidad)* <br /> NOTE: Proposal: <br />"As a senior user, I want to write messages in a chat room, so that can talk with people with whom I have some affinity." |  |  |  |  |
+| 13 | *(Yo Jaume quiero crear una sala de chat atractiva sobre platos típicos y recetas)* <br /> NOTE: Proposal: <br />"As a facilitating user, I want to create attractive chat rooms for senior users, so that they can participate chating in them." |  |  |  |  |
+| 14 | NOTE: Proposal: <br />As a facilitating user, I want to write messages in the chat rooms that I have created, so that dynamize the conversations. |  |  |  |  |
 
 
 
@@ -142,9 +145,8 @@
 
 ### Goal
 
->**Goal summary**
->
-> Goal Description. 
+> Plan chat development for senior users along with the figure of a facilitator who creates and supervises the chat rooms.
+Product to be funded by the health department. 
 
 ### Time Table
 
@@ -162,8 +164,9 @@
 
 | PBI | Task | Effort | Who | status | Comments |
 |-----|------|-------:|-----|--------|----------|
-|     |      |        |     |        |          |
-
+| 12,(13,14)    | Analyze new actors |        | Dani |        |          |
+| 12,(13,14)    | Design User Rest API |        | Dani |        |          |
+| 12,(13,14)    | Document modifications for new user stories |        | Dani |        |          |
 
 ## Sprint 4 - [2023-12-01]
 
