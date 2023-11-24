@@ -4,7 +4,9 @@ Welcome to the **Chat project** wiki!
 
 # Project Summary
 
-The purpose of this project is the creation of a chat system. The system is distributed in three main components:
+The purpose of this project is the creation of a chat system specialized in seniors users. 
+
+The system is distributed in three main components:
 
 - A SPA (Single-page application) based on **React** that runs the chat environment and is consumed by users through a web browser.
 - An administration website, which uses **Thymeleaf** for its rendering and whose purpose is the maintenance and management of the rooms and users of the chat system through **CRUD** operations.
