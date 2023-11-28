@@ -11,7 +11,7 @@ In the system there are four types of users represented by  the following roles:
 - **ADMIN**: role for Admin users authorized to manage Application Admin Website.
 - **USER**: role for registered users that uses the chat application.
 - ~~**GUEST**: role for temporal guest users that uses the application without registering.~~
-**FACILITATOR**: role for registered users that acts as facilitator. dynamize the conversations..
+- **FACILITATOR**: role for registered users that acts as facilitator. dynamize the conversations.
 
 **System** is the role for the special user system, who owns entities like default chat rooms and performs operations from the system application point of view. 
 
