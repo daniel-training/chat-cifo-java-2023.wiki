@@ -32,16 +32,16 @@
 | 3 | Basic Admin Website: CRUD for chat system preconfigurated Rooms | | | 1 | (*) Admin Website Role member leaves 2023/10/30 |
 | 4 | Users can chat in multiple rooms at same time |  |  |  |  |
 | 5 | Improve style & look
-| 5 | Users can signup and own their nickname |  |  |  |  |
-| 6 | Users can create own "public" rooms |  |  |  |  |
-| 7 | Admin can ban users |  |  |  |  |
-| 8 | Chats can be persisted in DB |  |  |  |  |
-| 9 | Users can create private one-to-one rooms to chat directly with other user of the active chat room.
-| 10 | Users can create own "private" rooms |  |  |  |  |
-| 11 | Users can directly send an email to communicate their private rooms |  |  |  |  |
-| 12 | *(Yo Antonia quiero hablar con personas con las que tenga alguna afinidad)* <br /> NOTE: Proposal: <br />"As a senior user, I want to write messages in a chat room, so that can talk with people with whom I have some affinity." |  |  |  |  |
-| 13 | *(Yo Jaume quiero crear una sala de chat atractiva sobre platos típicos y recetas)* <br /> NOTE: Proposal: <br />"As a facilitating user, I want to create attractive chat rooms for senior users, so that they can participate chating in them." |  |  |  |  |
-| 14 | NOTE: Proposal: <br />As a facilitating user, I want to write messages in the chat rooms that I have created, so that dynamize the conversations. |  |  |  |  |
+| 6 | Users can signup and own their nickname |  |  |  |  |
+| 7 | Users can create own "public" rooms |  |  |  |  |
+| 8 | Admin can ban users |  |  |  |  |
+| 9 | Chats can be persisted in DB |  |  |  |  |
+| 10 | Users can create private one-to-one rooms to chat directly with other user of the active chat room.
+| 11 | Users can create own "private" rooms |  |  |  |  |
+| 12 | Users can directly send an email to communicate their private rooms |  |  |  |  |
+| 13 | *(Yo Antonia quiero hablar con personas con las que tenga alguna afinidad)* <br /> NOTE: Proposal: <br />"As a senior user, I want to write messages in a chat room, so that can talk with people with whom I have some affinity." |  |  |  |  |
+| 14 | *(Yo Jaume quiero crear una sala de chat atractiva sobre platos típicos y recetas)* <br /> NOTE: Proposal: <br />"As a facilitating user, I want to create attractive chat rooms for senior users, so that they can participate chating in them." |  |  |  |  |
+| 15 | NOTE: Proposal: <br />As a facilitating user, I want to write messages in the chat rooms that I have created, so that dynamize the conversations. |  |  |  |  |
 
 
 
