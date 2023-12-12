@@ -28,3 +28,9 @@ Accessibility: Ensure that the chat application is easily accessible to individu
 Our client for this project is the Department of Health, as they have a vested interest in promoting the mental well-being of the elderly population. This chat application aligns with their goal of addressing social determinants of health, specifically targeting loneliness and social exclusion among the elderly.
 
 By providing a platform that encourages social interaction and community building, our solution contributes to the overall mental health and quality of life of the elderly population in urban areas.
+
+# User history
+### 1 User Antonia
+ - I, Antonia, want to talk to people with whom I share some affinity.
+### 2 User Pep
+  - I, Pep, want to create an engaging chat room about traditional dishes and recipes.
