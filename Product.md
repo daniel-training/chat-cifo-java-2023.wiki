@@ -34,3 +34,9 @@ By providing a platform that encourages social interaction and community buildin
  - I, Antonia, want to talk to people with whom I share some affinity.
 ### 2 User Pep
   - I, Pep, want to create an engaging chat room about traditional dishes and recipes.
+
+# Flow
+![image](https://github.com/daniel-training/chat-cifo-java-2023/assets/66095936/0b4303f1-501c-4cdd-a01f-2cb8be48f3f9)
+![image](https://github.com/daniel-training/chat-cifo-java-2023/assets/66095936/237801e0-52ff-4c6d-ad1c-d28874e46640)
+
+
