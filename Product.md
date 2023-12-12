@@ -39,4 +39,10 @@ By providing a platform that encourages social interaction and community buildin
 ![image](https://github.com/daniel-training/chat-cifo-java-2023/assets/66095936/0b4303f1-501c-4cdd-a01f-2cb8be48f3f9)
 ![image](https://github.com/daniel-training/chat-cifo-java-2023/assets/66095936/237801e0-52ff-4c6d-ad1c-d28874e46640)
 
+# Wireframes
+[Wireframe lazo](https://www.figma.com/proto/4SqfZDbFIzRnCDrQjMlH00/Chat?page-id=1%3A6&node-id=1-7&starting-point-node-id=60%3A588&scaling=scale-down&mode=design&t=JDu7N73mgkjmtATv-1)
+
+# High-fidelity prototype
+[High-fidelity prototype Lazo](https://www.figma.com/proto/4SqfZDbFIzRnCDrQjMlH00/Chat?page-id=86%3A445&node-id=86-615&starting-point-node-id=86%3A615&scaling=scale-down&mode=design&t=A52CmXqvpkeOhSVd-1)
+
 
