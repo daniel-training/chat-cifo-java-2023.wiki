@@ -42,6 +42,7 @@ The communications of the chat functionality between the **React** client applic
 # Project
 
 [Project](https://github.com/daniel-training/chat-cifo-java-2023/wiki/Project)
+[Scrum Team Board](https://miro.com/app/board/uXjVNNeLeOM=/?share_link_id=548035955207)
 
 
 
