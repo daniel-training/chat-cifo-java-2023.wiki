@@ -43,6 +43,6 @@ By providing a platform that encourages social interaction and community buildin
 [Wireframe lazo](https://www.figma.com/proto/4SqfZDbFIzRnCDrQjMlH00/Chat?page-id=1%3A6&node-id=1-7&starting-point-node-id=60%3A588&scaling=scale-down&mode=design&t=JDu7N73mgkjmtATv-1)
 
 # High-fidelity prototype
-[High-fidelity prototype Lazo](https://www.figma.com/proto/4SqfZDbFIzRnCDrQjMlH00/Chat?page-id=86%3A445&node-id=86-615&starting-point-node-id=86%3A615&scaling=scale-down&mode=design&t=A52CmXqvpkeOhSVd-1)
+[High-fidelity prototype](https://www.figma.com/proto/4SqfZDbFIzRnCDrQjMlH00/Chat?page-id=86%3A445&node-id=187-2383&starting-point-node-id=187%3A2383&scaling=scale-down&t=VPx5cUHwMcwhRcDs-1&show-proto-sidebar=1&mode=design)
 
 
