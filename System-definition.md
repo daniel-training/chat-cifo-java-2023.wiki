@@ -13,6 +13,8 @@ In the system there are four types of users represented by  the following roles:
 - ~~**GUEST**: role for temporal guest users that uses the application without registering.~~
 - **FACILITATOR**: role for registered users that acts as facilitator. dynamize the conversations.
 
+- **GHOST**: role for the special "system" user who takes ownership of objects belonging to a registered user when the user is deleted from the system.
+
 **System** is the role for the special user system, who owns entities like default chat rooms and performs operations from the system application point of view. 
 
 The **admin** role is assigned to admin users that are authorized to manage the Chat Admin Website. 
@@ -133,9 +135,16 @@ An registerd user can manage their profile data: name, surname, nickname, passwo
 
 ## Configuration
 
-Confituration are specialiced clases that specifies the configuration of the Spring Boot application and their services. For example it stablishes the broker setup for the WebSocket service in several aspects like their security configuration, the connection endpoint or the prefixes of endpoints for susbribe/publish and for send messages.
+Configuration are specialiced clases that specifies the configuration of the Spring Boot application and their services. For example it stablishes the broker setup for the WebSocket service in several aspects like their security configuration, the connection endpoint or the prefixes of endpoints for susbribe/publish and for send messages.
 
 Configuration Classes implements specific interfaces for specialized configuration areas, and it is an alternative to the configuration implemented and expressed via XML.
+
+## Security
+
+Spring Security is a framework that focuses on providing both authentication and authorization to Java applications. 
+
+The chat application uses JWT (JSON Web Tokens) to provide authentication and authorization.
+
 
 ## RestController
 

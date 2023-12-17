@@ -27,6 +27,14 @@ The communications of the chat functionality between the **React** client applic
 [https://github.com/NicoOgno/chat_client_React_StompJs](https://github.com/NicoOgno/chat_client_React_StompJs)
 
 
+## Interactive User Interface Prototype
+[User Interface High-fidelity Prototype](https://www.figma.com/proto/4SqfZDbFIzRnCDrQjMlH00/Chat?page-id=86%3A445&type=design&node-id=187-2383&viewport=862%2C-1290%2C0.28&t=2mJD7vpGBWnMogvq-1&scaling=scale-down&starting-point-node-id=187%3A2383&show-proto-sidebar=1&mode=design)
+
+
+## Wireframes
+[Wireframe lazo](https://www.figma.com/proto/4SqfZDbFIzRnCDrQjMlH00/Chat?page-id=1%3A6&node-id=1-7&starting-point-node-id=60%3A588&scaling=scale-down&mode=design&t=JDu7N73mgkjmtATv-1)
+
+
 ## Documentation
 
 [https://github.com/daniel-training/chat-cifo-java-2023/wiki](https://github.com/daniel-training/chat-cifo-java-2023/wiki)
@@ -42,6 +50,7 @@ The communications of the chat functionality between the **React** client applic
 # Project
 
 [Project](https://github.com/daniel-training/chat-cifo-java-2023/wiki/Project)
+
 [Scrum Team Board](https://miro.com/app/board/uXjVNNeLeOM=/?share_link_id=548035955207)
 
 

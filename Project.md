@@ -5,7 +5,7 @@
 |---|---|---|
 | SPA React Application | **Nico Ogno** | |
 | Spring Boot Application | **Daniel Vázquez** | |
-| Business |**Dulce Morín**| |
+| Financial |**Dulce Morín**| |
 | User Interface | **Sara Villanueva** | |
 
 
@@ -24,7 +24,15 @@
 
 
 
-# Product Backlog
+# Product Backlog & Spring Backlogs (from 2023-11-15 to 2023-12-15)
+
+[Scrum Team Board](https://miro.com/app/board/uXjVNNeLeOM=/?share_link_id=548035955207)
+
+<br />
+
+
+
+# Product Backlog (from 2023-10-11 to 2023-11-10)
 | Id | Item | Priority | Effort | Sprint | Status |
 |---:|------|----------|--------|:------:|--------|
 | 1 | Basic Spring Boot Application : WebSockets chat, REST API rooms, Admin Website Room CRUD | | | 1 | done |
@@ -138,148 +146,5 @@
 | 1 | Implement room, user, message database one-to-may relations  |   | Dani | done  |   |
 | 1 | Documentation, UML , maintain and enhance sections |   | Dani | done  |   |
 | 2 | Implement react app with Stomp.js  |  | Nico | done  |
-
-
-
-## Sprint 3 - [2023-11-24]
-
-### Goal
-
-> Plan chat development for senior users along with the figure of a facilitator who creates and supervises the chat rooms.
-Product to be funded by the health department. 
-
-### Time Table
-
-|                    |     | Mon | Tue | Wed | Thu | Fri | TOTAL |
-|--------------------|-----|----:|----:|----:|----:|----:|------:|
-| **Nico Ogno**      | Class dev time <br /> Home dev time|  | <br />  |  | <br /> | <br /> | **h** |
-| **Daniel Vázquez** | Class dev time <br /> Home dev time | <br />  |  2h <br /> 1h 30min | 2h <br /> 1h 30min | 2h <br /> 1h 30min |  | **h**  |
-| **Dulce Morín** | Class dev time <br /> Home dev time | <br />  |  <br /> | <br /> |  <br />  |  <br /> | **h**  |
-| **Sara Villanueva** | Class dev time <br /> Home dev time | <br />  |  <br />  | <br /> |  <br />  |  <br />  | **h**  |
-| **TOTAL**          |  |  |  |   |   |   | **h**  |   
-
-
-
-### Tasks
-
-| PBI | Task | Effort | Who | status | Comments |
-|-----|------|-------:|-----|--------|----------|
-| 12,(13,14)    | Analyze new actors |        | Dani |        |          |
-| 12,(13,14)    | Design User Rest API |        | Dani |        |          |
-| 12,(13,14)    | Document modifications for new user stories |        | Dani |        |          |
-
-## Sprint 4 - [2023-12-01]
-
-### Goal
-
->**Goal summary**
->
-> Goal Description. 
-
-
-### Time Table
-
-|                    |     | Mon | Tue | Wed | Thu | Fri | TOTAL |
-|--------------------|-----|----:|----:|----:|----:|----:|------:|
-| **Nico Ogno**      | Class dev time <br /> Home dev time|  | <br />  |  | <br /> | <br /> | **h** |
-| **Daniel Vázquez** | Class dev time <br /> Home dev time | <br />  |  2h <br /> 1h 30min | 2h <br /> 1h 30min | 2h <br /> 1h 30min |  | **h**  |
-| **Dulce Morín** | Class dev time <br /> Home dev time | <br />  |  <br /> | <br /> |  <br />  |  <br /> | **h**  |
-| **Sara Villanueva** | Class dev time <br /> Home dev time | <br />  |  <br />  | <br /> |  <br />  |  <br />  | **h**  |
-| **TOTAL**          |  |  |  |   |   |   | **h**  |   
-
-
-
-### Tasks
-
-| PBI | Task | Effort | Who | status | Comments |
-|-----|------|-------:|-----|--------|----------|
-|     |      |        |     |        |          |
-
-
-
-
-## Sprint 5 - [2023-12-01]
-
-### Goal
-
->**Goal summary**
->
-> Goal Description. 
-
-
-### Time Table
-
-|                    |     | Mon | Tue | Wed | Thu | Fri | TOTAL |
-|--------------------|-----|----:|----:|----:|----:|----:|------:|
-| **Nico Ogno**      | Class dev time <br /> Home dev time|  | <br />  |  | <br /> | <br /> | **h** |
-| **Daniel Vázquez** | Class dev time <br /> Home dev time | <br />  |  2h <br /> 1h 30min | 2h <br /> 1h 30min | 2h <br /> 1h 30min |  | **h**  |
-| **Dulce Morín** | Class dev time <br /> Home dev time | <br />  |  <br /> | <br /> |  <br />  |  <br /> | **h**  |
-| **Sara Villanueva** | Class dev time <br /> Home dev time | <br />  |  <br />  | <br /> |  <br />  |  <br />  | **h**  |
-| **TOTAL**          |  |  |  |   |   |   | **h**  |   
-
-
-
-### Tasks
-
-| PBI | Task | Effort | Who | status | Comments |
-|-----|------|-------:|-----|--------|----------|
-|     |      |        |     |        |          |
-
-
-
-## Sprint 6 - [2023-12-08]
-
-### Goal
-
->**Goal summary**
->
-> Goal Description. 
-
-
-### Time Table
-
-|                    |     | Mon | Tue | Wed | Thu | Fri | TOTAL |
-|--------------------|-----|----:|----:|----:|----:|----:|------:|
-| **Nico Ogno**      | Class dev time <br /> Home dev time|  | <br />  |  | <br /> | <br /> | **h** |
-| **Daniel Vázquez** | Class dev time <br /> Home dev time | <br />  |  2h <br /> 1h 30min | 2h <br /> 1h 30min | 2h <br /> 1h 30min |  | **h**  |
-| **Dulce Morín** | Class dev time <br /> Home dev time | <br />  |  <br /> | <br /> |  <br />  |  <br /> | **h**  |
-| **Sara Villanueva** | Class dev time <br /> Home dev time | <br />  |  <br />  | <br /> |  <br />  |  <br />  | **h**  |
-| **TOTAL**          |  |  |  |   |   |   | **h**  |   
-
-
-
-### Tasks
-
-| PBI | Task | Effort | Who | status | Comments |
-|-----|------|-------:|-----|--------|----------|
-|     |      |        |     |        |          |
-
-
-## Sprint 7 - [2023-12-15]
-
-### Goal
-
->**Goal summary**
->
-> Goal Description. 
-
-
-### Time Table
-
-|                    |     | Mon | Tue | Wed | Thu | Fri | TOTAL |
-|--------------------|-----|----:|----:|----:|----:|----:|------:|
-| **Nico Ogno**      | Class dev time <br /> Home dev time|  | <br />  |  | <br /> | <br /> | **h** |
-| **Daniel Vázquez** | Class dev time <br /> Home dev time | <br />  |  2h <br /> 1h 30min | 2h <br /> 1h 30min | 2h <br /> 1h 30min |  | **h**  |
-| **Dulce Morín** | Class dev time <br /> Home dev time | <br />  |  <br /> | <br /> |  <br />  |  <br /> | **h**  |
-| **Sara Villanueva** | Class dev time <br /> Home dev time | <br />  |  <br />  | <br /> |  <br />  |  <br />  | **h**  |
-| **TOTAL**          |  |  |  |   |   |   | **h**  |   
-
-
-
-### Tasks
-
-| PBI | Task | Effort | Who | status | Comments |
-|-----|------|-------:|-----|--------|----------|
-|     |      |        |     |        |          |
 
 

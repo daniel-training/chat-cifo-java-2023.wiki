@@ -134,3 +134,8 @@ The estimated cash flow for this project is as follows:
 An ascending cash flow is expected (See Budget Plan table).
 
 **Budget Plan SENIOR CHAT**
+
+[preliminary_budget_financial_plan.pdf](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/preliminary_budget_financial_plan.pdf)
+
+[![](https://github.com/daniel-training/chat-cifo-java-2023/blob/main/resources/wiki/images/preliminary_budget_financial_plan.jpg)](https://raw.githubusercontent.com/daniel-training/chat-cifo-java-2023/main/resources/wiki/images/preliminary_budget_financial_plan.pdf)
+
