@@ -316,10 +316,22 @@ curl -XPOST user:password@localhost:8080/api/v1/login
 
 **Use a resoure with the obtained token to Authorization**
 
+For example, get all rooms:
+
 ```
 curl -H 'Accept: application/json' \
      -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NDczNiwiaWF0IjoxNzAyODk0NzM2LCJzY29wZSI6ImFwcCJ9.T_M5UQDlk9_rVTjkN8a1jse0ixtyZLahyVab0tqdcNJHd8jynPAs32vMdam2fFWmoMwl0pFsaeid-jApwCFh2oY3ZclsnWZ5mPdK4tIazEbbWLO8os1MCX9tKmXoY70bIf53wE2NQ31_U83uWDL3uea8Ic6BwgexZce8RjXWKrgxwxKA55U3R2ZYE0sdtme0iR64dZnPgZFGye2Qv_OAiMoEed7L82QLevE1mTpNJeyALE-0nmGTS5EPcurqp2buqDNazpJylZSSv3R1aHtG7Z17dTxd2J37mxZp43sMdY5XE5Z2Y6zBdHuhrxZyWyd06stiluGvUcl7wG_WTkElow" \
      http://localhost:8080/api/v1/rooms
+```
+
+An example to post a room creation:
+
+```
+curl -v \
+     -d '{"id":null,"uuid":null,"title":"Nature","description":null,"owner":null,"createdAt":null,"updatedAt":null}' \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X POST http://localhost:8080/api/v1/rooms
 ```
 
 
@@ -342,6 +354,15 @@ curl -v http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
 ```
 
 **POST room create**
+
+```
+curl -v \
+     -d '{"id":null,"uuid":null,"title":"Nature","description":null,"owner":null,"createdAt":null,"updatedAt":null}' \
+     -H 'Content-Type: application/json' \
+     -X POST http://localhost:8080/api/v1/rooms
+```
+
+To facilitate development executions, a file resource can be used containing the json data.
 
 **room.json** file for the POST create test:
 ```
