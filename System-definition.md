@@ -340,25 +340,35 @@ curl -v \
 
 **GET all rooms**
 ```
-curl -v http://localhost:8080/api/v1/rooms
+curl -v \
+     -H 'Accept: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NDczNiwiaWF0IjoxNzAyODk0NzM2LCJzY29wZSI6ImFwcCJ9.T_M5UQDlk9_rVTjkN8a1jse0ixtyZLahyVab0tqdcNJHd8jynPAs32vMdam2fFWmoMwl0pFsaeid-jApwCFh2oY3ZclsnWZ5mPdK4tIazEbbWLO8os1MCX9tKmXoY70bIf53wE2NQ31_U83uWDL3uea8Ic6BwgexZce8RjXWKrgxwxKA55U3R2ZYE0sdtme0iR64dZnPgZFGye2Qv_OAiMoEed7L82QLevE1mTpNJeyALE-0nmGTS5EPcurqp2buqDNazpJylZSSv3R1aHtG7Z17dTxd2J37mxZp43sMdY5XE5Z2Y6zBdHuhrxZyWyd06stiluGvUcl7wG_WTkElow" \
+     http://localhost:8080/api/v1/rooms
 ```
 
 **GET room with id 6**
 ```
-curl -v http://localhost:8080/api/v1/rooms/6
+curl -v \
+     -H 'Accept: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NDczNiwiaWF0IjoxNzAyODk0NzM2LCJzY29wZSI6ImFwcCJ9.T_M5UQDlk9_rVTjkN8a1jse0ixtyZLahyVab0tqdcNJHd8jynPAs32vMdam2fFWmoMwl0pFsaeid-jApwCFh2oY3ZclsnWZ5mPdK4tIazEbbWLO8os1MCX9tKmXoY70bIf53wE2NQ31_U83uWDL3uea8Ic6BwgexZce8RjXWKrgxwxKA55U3R2ZYE0sdtme0iR64dZnPgZFGye2Qv_OAiMoEed7L82QLevE1mTpNJeyALE-0nmGTS5EPcurqp2buqDNazpJylZSSv3R1aHtG7Z17dTxd2J37mxZp43sMdY5XE5Z2Y6zBdHuhrxZyWyd06stiluGvUcl7wG_WTkElow" \
+     http://localhost:8080/api/v1/rooms/6
 ```
 
 **GET room with uuid f9f270d2-7879-4ae8-b2da-87f16108df55**
 ```
-curl -v http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
+curl -v \
+     -H 'Accept: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NDczNiwiaWF0IjoxNzAyODk0NzM2LCJzY29wZSI6ImFwcCJ9.T_M5UQDlk9_rVTjkN8a1jse0ixtyZLahyVab0tqdcNJHd8jynPAs32vMdam2fFWmoMwl0pFsaeid-jApwCFh2oY3ZclsnWZ5mPdK4tIazEbbWLO8os1MCX9tKmXoY70bIf53wE2NQ31_U83uWDL3uea8Ic6BwgexZce8RjXWKrgxwxKA55U3R2ZYE0sdtme0iR64dZnPgZFGye2Qv_OAiMoEed7L82QLevE1mTpNJeyALE-0nmGTS5EPcurqp2buqDNazpJylZSSv3R1aHtG7Z17dTxd2J37mxZp43sMdY5XE5Z2Y6zBdHuhrxZyWyd06stiluGvUcl7wG_WTkElow" \
+     http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
 ```
 
 **POST room create**
 
 ```
 curl -v \
-     -d '{"id":null,"uuid":null,"title":"Nature","description":null,"owner":null,"createdAt":null,"updatedAt":null}' \
+     -d '{"title":"Nature","description":"Love Nature","owner":null}' \
      -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
      -X POST http://localhost:8080/api/v1/rooms
 ```
 
@@ -367,106 +377,164 @@ To facilitate development executions, a file resource can be used containing the
 **room.json** file for the POST create test:
 ```
 {
-    "id":null,
-    "uuid":null,
     "title":"Nature",
-    "description":null,
-    "owner":null,
-    "createdAt":null,
-    "updatedAt":null
+    "description":"Love Nature",
+    "owner":null
 }
 ```
 
 ```
-curl -v -d @room.json -H 'Content-Type: application/json' -X POST http://localhost:8080/api/v1/rooms
+curl -v \
+     -d @room.json \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X POST http://localhost:8080/api/v1/rooms
 ```
 
 **PATCH room update**
 
-**room_patch.json** file for the PATCH update test:
+```
+curl -v \
+     -d '{"id":2, "title":"Code","description":"We Love Code!!!!"}' \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X PATCH http://localhost:8080/api/v1/rooms/2
 ```
 
+**room_patch.json** file for the PATCH update test:
+
+```
 {
+    "id": 2,
     "title":"Code",
-    "description":"Love Code!!!!"
+    "description":"We Love Code!!!!"
 }
 ```
+
 ```
-curl -v -d @room_patch.json -H 'Content-Type: application/json' -X PATCH http://localhost:8080/api/v1/rooms/2
+curl -v \
+     -d @room_patch.json \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X PATCH PATCH http://localhost:8080/api/v1/rooms/2
 ```
 
 **DELETE room delete with id 53**
 ```
-curl -v -X DELETE http://localhost:8080/api/v1/rooms/53
-``````
+curl -v \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X DELETE http://localhost:8080/api/v1/rooms/53
+```
 
 **DELETE room delete with uuid f9f270d2-7879-4ae8-b2da-87f16108df55**
 ```
-curl -v -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
-``````
+curl -v \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X DELETE http://localhost:8080/api/v1/rooms/f9f270d2-7879-4ae8-b2da-87f16108df55
+```
 
 ### User CRUD
 
-
 **GET all Users**
+
 ```
-curl -v http://localhost:8080/api/v1/users
+curl -v \
+     -H 'Accept: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NDczNiwiaWF0IjoxNzAyODk0NzM2LCJzY29wZSI6ImFwcCJ9.T_M5UQDlk9_rVTjkN8a1jse0ixtyZLahyVab0tqdcNJHd8jynPAs32vMdam2fFWmoMwl0pFsaeid-jApwCFh2oY3ZclsnWZ5mPdK4tIazEbbWLO8os1MCX9tKmXoY70bIf53wE2NQ31_U83uWDL3uea8Ic6BwgexZce8RjXWKrgxwxKA55U3R2ZYE0sdtme0iR64dZnPgZFGye2Qv_OAiMoEed7L82QLevE1mTpNJeyALE-0nmGTS5EPcurqp2buqDNazpJylZSSv3R1aHtG7Z17dTxd2J37mxZp43sMdY5XE5Z2Y6zBdHuhrxZyWyd06stiluGvUcl7wG_WTkElow" \
+     http://localhost:8080/api/v1/users
 ```
 
 **GET user with id 8**
 ```
-curl -v http://localhost:8080/api/v1/users/8
+curl -v \
+     -H 'Accept: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NDczNiwiaWF0IjoxNzAyODk0NzM2LCJzY29wZSI6ImFwcCJ9.T_M5UQDlk9_rVTjkN8a1jse0ixtyZLahyVab0tqdcNJHd8jynPAs32vMdam2fFWmoMwl0pFsaeid-jApwCFh2oY3ZclsnWZ5mPdK4tIazEbbWLO8os1MCX9tKmXoY70bIf53wE2NQ31_U83uWDL3uea8Ic6BwgexZce8RjXWKrgxwxKA55U3R2ZYE0sdtme0iR64dZnPgZFGye2Qv_OAiMoEed7L82QLevE1mTpNJeyALE-0nmGTS5EPcurqp2buqDNazpJylZSSv3R1aHtG7Z17dTxd2J37mxZp43sMdY5XE5Z2Y6zBdHuhrxZyWyd06stiluGvUcl7wG_WTkElow" \
+     http://localhost:8080/api/v1/users/8
 ```
 
 **GET user with uuid d27870e8-7da9-4168-b2d7-85fa61b8ef42**
 ```
-curl -v http://localhost:8080/api/v1/users/d27870e8-7da9-4168-b2d7-85fa61b8ef42
+curl -v \
+     -H 'Accept: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NDczNiwiaWF0IjoxNzAyODk0NzM2LCJzY29wZSI6ImFwcCJ9.T_M5UQDlk9_rVTjkN8a1jse0ixtyZLahyVab0tqdcNJHd8jynPAs32vMdam2fFWmoMwl0pFsaeid-jApwCFh2oY3ZclsnWZ5mPdK4tIazEbbWLO8os1MCX9tKmXoY70bIf53wE2NQ31_U83uWDL3uea8Ic6BwgexZce8RjXWKrgxwxKA55U3R2ZYE0sdtme0iR64dZnPgZFGye2Qv_OAiMoEed7L82QLevE1mTpNJeyALE-0nmGTS5EPcurqp2buqDNazpJylZSSv3R1aHtG7Z17dTxd2J37mxZp43sMdY5XE5Z2Y6zBdHuhrxZyWyd06stiluGvUcl7wG_WTkElow" \
+     http://localhost:8080/api/v1/users/d27870e8-7da9-4168-b2d7-85fa61b8ef42
 ```
 
 **POST user create**
 
+```
+curl -v \
+     -d '{"role":"USER", "name":"Dummy", "surname":"Bot","nickname":"SuperDummy","email":"dummy@email.com"}' \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X POST http://localhost:8080/api/v1/users
+```
+
 **user.json** file for the POST create test:
 ```
 {
-    "id":null,
-    "uuid":null,
-    "role":"null",
-    "name":"null",
-    "surname":null,
-    "nickname":null,
-    "email":null
+    "role":"USER",
+    "name":"Dummy",
+    "surname":"Bot",
+    "nickname":"SuperDummy",
+    "email":"dummy@email.com"
 }
 ```
 
 ```
-curl -v -d @user.json -H 'Content-Type: application/json' -X POST http://localhost:8080/api/v1/users
+curl -v \
+     -d @user.json \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X POST http://localhost:8080/api/v1/users
 ```
 
 **PATCH user update**
 
-**user_patch.json** file for the PATCH update test:
+```
+curl -v \
+     -d '{"name":"David","surname":"Rosemary"}' \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X PATCH http://localhost:8080/api/v1/users/6
 ```
 
+**user_patch.json** file for the PATCH update test:
+
+```
 {
     "name":"David",
     "surname":"Rosemary"
 }
 ```
+
 ```
-curl -v -d @user_patch.json -H 'Content-Type: application/json' -X PATCH http://localhost:8080/api/v1/users/6
+curl -v \
+     -d @user_patch.json \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X PATCH http://localhost:8080/api/v1/users/6
 ```
 
 **DELETE user delete with id 27**
+
 ```
-curl -v -X DELETE http://localhost:8080/api/v1/users/27
-``````
+curl -v \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X DELETE http://localhost:8080/api/v1/users/27
+```
 
 **DELETE user delete with uuid d27870e8-7da9-4168-b2d7-85fa61b8ef42**
+
 ```
-curl -v -X DELETE http://localhost:8080/api/v1/users/d27870e8-7da9-4168-b2d7-85fa61b8ef42
-``````
-
-
+curl -v \
+     -H 'Content-Type: application/json' \
+     -H "Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJzZWxmIiwic3ViIjoidXNlciIsImV4cCI6MTc4OTI5NTg2OSwiaWF0IjoxNzAyODk1ODY5LCJzY29wZSI6ImFwcCJ9.uWpIBr6NZGVRdMuZZlWdmGFaDPzjtPpHB1IGEE_VbGeLyqv6Y11Gby1y34rbdEj7hkRrzPyi8nMyNGeHxqlxiuolEAzonyE5DwzLLATOjncEiz64nnUYpkzfh0eyAQhT-FMcug35STuLJDEdvbvD-pgrKaXubp11vFuO0Szz7lGvZLbAK7SEc1oebXZZXKQxKwosM66EQQrI6FYgyUzglMFlfEtUQbFzHBexHfVKYLLg0f8xwShqb8_D5nnJoSGUK194EQmmMRz9UogsFhEBLvMMhub0ViORiYWo4HJRIRSzByoVus-UiNAlNIymhufBzwIlZkiRtgbxRZOBwnY-Rg" \
+     -X DELETE http://localhost:8080/api/v1/users/d27870e8-7da9-4168-b2d7-85fa61b8ef42
+```
 
 
 ## Website Endpoints 
